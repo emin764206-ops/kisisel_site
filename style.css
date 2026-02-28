@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+header {
+    background-color:pink;
+    color: rgb(243, 122, 122);
+    padding: 30px;
+    
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+section {
+    margin: 40px;
+}
+
+footer {
+    background-color:rgb(3, 20, 77);
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+body.dark {
+  background-color: #121212;
+  color: white;
+  
+}
+
+
